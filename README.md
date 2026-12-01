@@ -415,6 +415,7 @@ Solutions to All the Leetcode Problems
 ## Recursion
 |  |
 | ------- |
+| [0206-reverse-linked-list](https://github.com/Aniket-Singh25cp/Leetcode-Problems/tree/master/0206-reverse-linked-list) |
 | [0231-power-of-two](https://github.com/Aniket-Singh25cp/Leetcode-Problems/tree/master/0231-power-of-two) |
 | [0509-fibonacci-number](https://github.com/Aniket-Singh25cp/Leetcode-Problems/tree/master/0509-fibonacci-number) |
 ## Memoization
@@ -530,4 +531,8 @@ Solutions to All the Leetcode Problems
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/Aniket-Singh25cp/Leetcode-Problems/tree/master/1201-ugly-number-iii) |
+## Linked List
+|  |
+| ------- |
+| [0206-reverse-linked-list](https://github.com/Aniket-Singh25cp/Leetcode-Problems/tree/master/0206-reverse-linked-list) |
 <!---LeetCode Topics End-->
