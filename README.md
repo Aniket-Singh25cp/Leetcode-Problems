@@ -153,6 +153,7 @@ Solutions to All the Leetcode Problems
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Aniket-Singh25cp/Leetcode-Problems/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0012-integer-to-roman](https://github.com/Aniket-Singh25cp/Leetcode-Problems/tree/master/0012-integer-to-roman) |
+| [0013-roman-to-integer](https://github.com/Aniket-Singh25cp/Leetcode-Problems/tree/master/0013-roman-to-integer) |
 | [0041-first-missing-positive](https://github.com/Aniket-Singh25cp/Leetcode-Problems/tree/master/0041-first-missing-positive) |
 | [0169-majority-element](https://github.com/Aniket-Singh25cp/Leetcode-Problems/tree/master/0169-majority-element) |
 | [0202-happy-number](https://github.com/Aniket-Singh25cp/Leetcode-Problems/tree/master/0202-happy-number) |
@@ -184,6 +185,7 @@ Solutions to All the Leetcode Problems
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Aniket-Singh25cp/Leetcode-Problems/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0012-integer-to-roman](https://github.com/Aniket-Singh25cp/Leetcode-Problems/tree/master/0012-integer-to-roman) |
+| [0013-roman-to-integer](https://github.com/Aniket-Singh25cp/Leetcode-Problems/tree/master/0013-roman-to-integer) |
 | [0020-valid-parentheses](https://github.com/Aniket-Singh25cp/Leetcode-Problems/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/Aniket-Singh25cp/Leetcode-Problems/tree/master/0022-generate-parentheses) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Aniket-Singh25cp/Leetcode-Problems/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
@@ -226,6 +228,7 @@ Solutions to All the Leetcode Problems
 | ------- |
 | [0007-reverse-integer](https://github.com/Aniket-Singh25cp/Leetcode-Problems/tree/master/0007-reverse-integer) |
 | [0012-integer-to-roman](https://github.com/Aniket-Singh25cp/Leetcode-Problems/tree/master/0012-integer-to-roman) |
+| [0013-roman-to-integer](https://github.com/Aniket-Singh25cp/Leetcode-Problems/tree/master/0013-roman-to-integer) |
 | [0029-divide-two-integers](https://github.com/Aniket-Singh25cp/Leetcode-Problems/tree/master/0029-divide-two-integers) |
 | [0168-excel-sheet-column-title](https://github.com/Aniket-Singh25cp/Leetcode-Problems/tree/master/0168-excel-sheet-column-title) |
 | [0172-factorial-trailing-zeroes](https://github.com/Aniket-Singh25cp/Leetcode-Problems/tree/master/0172-factorial-trailing-zeroes) |
