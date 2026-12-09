@@ -237,6 +237,7 @@ Solutions to All the Leetcode Problems
 | [0012-integer-to-roman](https://github.com/Aniket-Singh25cp/Leetcode-Problems/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/Aniket-Singh25cp/Leetcode-Problems/tree/master/0013-roman-to-integer) |
 | [0029-divide-two-integers](https://github.com/Aniket-Singh25cp/Leetcode-Problems/tree/master/0029-divide-two-integers) |
+| [0062-unique-paths](https://github.com/Aniket-Singh25cp/Leetcode-Problems/tree/master/0062-unique-paths) |
 | [0168-excel-sheet-column-title](https://github.com/Aniket-Singh25cp/Leetcode-Problems/tree/master/0168-excel-sheet-column-title) |
 | [0172-factorial-trailing-zeroes](https://github.com/Aniket-Singh25cp/Leetcode-Problems/tree/master/0172-factorial-trailing-zeroes) |
 | [0189-rotate-array](https://github.com/Aniket-Singh25cp/Leetcode-Problems/tree/master/0189-rotate-array) |
@@ -392,6 +393,7 @@ Solutions to All the Leetcode Problems
 | [0022-generate-parentheses](https://github.com/Aniket-Singh25cp/Leetcode-Problems/tree/master/0022-generate-parentheses) |
 | [0053-maximum-subarray](https://github.com/Aniket-Singh25cp/Leetcode-Problems/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/Aniket-Singh25cp/Leetcode-Problems/tree/master/0055-jump-game) |
+| [0062-unique-paths](https://github.com/Aniket-Singh25cp/Leetcode-Problems/tree/master/0062-unique-paths) |
 | [0118-pascals-triangle](https://github.com/Aniket-Singh25cp/Leetcode-Problems/tree/master/0118-pascals-triangle) |
 | [0120-triangle](https://github.com/Aniket-Singh25cp/Leetcode-Problems/tree/master/0120-triangle) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Aniket-Singh25cp/Leetcode-Problems/tree/master/0121-best-time-to-buy-and-sell-stock) |
@@ -500,6 +502,7 @@ Solutions to All the Leetcode Problems
 ## Combinatorics
 |  |
 | ------- |
+| [0062-unique-paths](https://github.com/Aniket-Singh25cp/Leetcode-Problems/tree/master/0062-unique-paths) |
 | [0458-poor-pigs](https://github.com/Aniket-Singh25cp/Leetcode-Problems/tree/master/0458-poor-pigs) |
 | [1201-ugly-number-iii](https://github.com/Aniket-Singh25cp/Leetcode-Problems/tree/master/1201-ugly-number-iii) |
 ## Boyer–Moore Majority Vote Algorithm
