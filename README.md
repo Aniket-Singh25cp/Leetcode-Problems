@@ -61,6 +61,7 @@ Solutions to All the Leetcode Problems
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/Aniket-Singh25cp/Leetcode-Problems/tree/master/2114-maximum-number-of-words-found-in-sentences) |
 | [2239-find-closest-number-to-zero](https://github.com/Aniket-Singh25cp/Leetcode-Problems/tree/master/2239-find-closest-number-to-zero) |
 | [2256-minimum-average-difference](https://github.com/Aniket-Singh25cp/Leetcode-Problems/tree/master/2256-minimum-average-difference) |
+| [2295-replace-elements-in-an-array](https://github.com/Aniket-Singh25cp/Leetcode-Problems/tree/master/2295-replace-elements-in-an-array) |
 | [2535-difference-between-element-sum-and-digit-sum-of-an-array](https://github.com/Aniket-Singh25cp/Leetcode-Problems/tree/master/2535-difference-between-element-sum-and-digit-sum-of-an-array) |
 | [2540-minimum-common-value](https://github.com/Aniket-Singh25cp/Leetcode-Problems/tree/master/2540-minimum-common-value) |
 | [2553-separate-the-digits-in-an-array](https://github.com/Aniket-Singh25cp/Leetcode-Problems/tree/master/2553-separate-the-digits-in-an-array) |
@@ -179,6 +180,7 @@ Solutions to All the Leetcode Problems
 | [1748-sum-of-unique-elements](https://github.com/Aniket-Singh25cp/Leetcode-Problems/tree/master/1748-sum-of-unique-elements) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/Aniket-Singh25cp/Leetcode-Problems/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/Aniket-Singh25cp/Leetcode-Problems/tree/master/1832-check-if-the-sentence-is-pangram) |
+| [2295-replace-elements-in-an-array](https://github.com/Aniket-Singh25cp/Leetcode-Problems/tree/master/2295-replace-elements-in-an-array) |
 | [2540-minimum-common-value](https://github.com/Aniket-Singh25cp/Leetcode-Problems/tree/master/2540-minimum-common-value) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/Aniket-Singh25cp/Leetcode-Problems/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [2916-subarrays-distinct-element-sum-of-squares-ii](https://github.com/Aniket-Singh25cp/Leetcode-Problems/tree/master/2916-subarrays-distinct-element-sum-of-squares-ii) |
@@ -329,6 +331,7 @@ Solutions to All the Leetcode Problems
 | [1920-build-array-from-permutation](https://github.com/Aniket-Singh25cp/Leetcode-Problems/tree/master/1920-build-array-from-permutation) |
 | [1929-concatenation-of-array](https://github.com/Aniket-Singh25cp/Leetcode-Problems/tree/master/1929-concatenation-of-array) |
 | [1945-sum-of-digits-of-string-after-convert](https://github.com/Aniket-Singh25cp/Leetcode-Problems/tree/master/1945-sum-of-digits-of-string-after-convert) |
+| [2295-replace-elements-in-an-array](https://github.com/Aniket-Singh25cp/Leetcode-Problems/tree/master/2295-replace-elements-in-an-array) |
 | [2553-separate-the-digits-in-an-array](https://github.com/Aniket-Singh25cp/Leetcode-Problems/tree/master/2553-separate-the-digits-in-an-array) |
 | [2974-minimum-number-game](https://github.com/Aniket-Singh25cp/Leetcode-Problems/tree/master/2974-minimum-number-game) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/Aniket-Singh25cp/Leetcode-Problems/tree/master/3069-distribute-elements-into-two-arrays-i) |
