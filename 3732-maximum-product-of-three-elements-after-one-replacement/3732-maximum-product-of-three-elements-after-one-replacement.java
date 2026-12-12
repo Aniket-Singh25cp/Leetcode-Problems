@@ -11,6 +11,6 @@ class Solution {
                 smax = abs;
             }
         }
-        return max * smax * (long)1e5;
+        return max * smax * 100000L;
     }
 }
