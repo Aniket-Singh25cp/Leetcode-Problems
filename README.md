@@ -251,6 +251,7 @@ Solutions to All the Leetcode Problems
 | [0189-rotate-array](https://github.com/Aniket-Singh25cp/Leetcode-Problems/tree/master/0189-rotate-array) |
 | [0202-happy-number](https://github.com/Aniket-Singh25cp/Leetcode-Problems/tree/master/0202-happy-number) |
 | [0204-count-primes](https://github.com/Aniket-Singh25cp/Leetcode-Problems/tree/master/0204-count-primes) |
+| [0223-rectangle-area](https://github.com/Aniket-Singh25cp/Leetcode-Problems/tree/master/0223-rectangle-area) |
 | [0231-power-of-two](https://github.com/Aniket-Singh25cp/Leetcode-Problems/tree/master/0231-power-of-two) |
 | [0263-ugly-number](https://github.com/Aniket-Singh25cp/Leetcode-Problems/tree/master/0263-ugly-number) |
 | [0264-ugly-number-ii](https://github.com/Aniket-Singh25cp/Leetcode-Problems/tree/master/0264-ugly-number-ii) |
@@ -416,6 +417,7 @@ Solutions to All the Leetcode Problems
 ## Geometry
 |  |
 | ------- |
+| [0223-rectangle-area](https://github.com/Aniket-Singh25cp/Leetcode-Problems/tree/master/0223-rectangle-area) |
 | [0836-rectangle-overlap](https://github.com/Aniket-Singh25cp/Leetcode-Problems/tree/master/0836-rectangle-overlap) |
 ## Sorting
 |  |
