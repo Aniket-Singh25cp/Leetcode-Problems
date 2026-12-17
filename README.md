@@ -85,6 +85,7 @@ Solutions to All the Leetcode Problems
 | [3727-maximum-alternating-sum-of-squares](https://github.com/Aniket-Singh25cp/Leetcode-Problems/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Aniket-Singh25cp/Leetcode-Problems/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/Aniket-Singh25cp/Leetcode-Problems/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/Aniket-Singh25cp/Leetcode-Problems/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 | [3903-smallest-stable-index-i](https://github.com/Aniket-Singh25cp/Leetcode-Problems/tree/master/3903-smallest-stable-index-i) |
 | [3904-smallest-stable-index-ii](https://github.com/Aniket-Singh25cp/Leetcode-Problems/tree/master/3904-smallest-stable-index-ii) |
 | [3942-minimum-operations-to-sort-a-permutation](https://github.com/Aniket-Singh25cp/Leetcode-Problems/tree/master/3942-minimum-operations-to-sort-a-permutation) |
@@ -302,6 +303,7 @@ Solutions to All the Leetcode Problems
 | [2427-number-of-common-factors](https://github.com/Aniket-Singh25cp/Leetcode-Problems/tree/master/2427-number-of-common-factors) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/Aniket-Singh25cp/Leetcode-Problems/tree/master/2778-sum-of-squares-of-special-elements) |
 | [3345-smallest-divisible-digit-product-i](https://github.com/Aniket-Singh25cp/Leetcode-Problems/tree/master/3345-smallest-divisible-digit-product-i) |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/Aniket-Singh25cp/Leetcode-Problems/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 ## Number Theory
 |  |
 | ------- |
