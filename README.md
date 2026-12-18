@@ -256,6 +256,7 @@ Solutions to All the Leetcode Problems
 | [0231-power-of-two](https://github.com/Aniket-Singh25cp/Leetcode-Problems/tree/master/0231-power-of-two) |
 | [0263-ugly-number](https://github.com/Aniket-Singh25cp/Leetcode-Problems/tree/master/0263-ugly-number) |
 | [0264-ugly-number-ii](https://github.com/Aniket-Singh25cp/Leetcode-Problems/tree/master/0264-ugly-number-ii) |
+| [0279-perfect-squares](https://github.com/Aniket-Singh25cp/Leetcode-Problems/tree/master/0279-perfect-squares) |
 | [0367-valid-perfect-square](https://github.com/Aniket-Singh25cp/Leetcode-Problems/tree/master/0367-valid-perfect-square) |
 | [0441-arranging-coins](https://github.com/Aniket-Singh25cp/Leetcode-Problems/tree/master/0441-arranging-coins) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Aniket-Singh25cp/Leetcode-Problems/tree/master/0453-minimum-moves-to-equal-array-elements) |
@@ -413,6 +414,7 @@ Solutions to All the Leetcode Problems
 | [0120-triangle](https://github.com/Aniket-Singh25cp/Leetcode-Problems/tree/master/0120-triangle) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Aniket-Singh25cp/Leetcode-Problems/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0264-ugly-number-ii](https://github.com/Aniket-Singh25cp/Leetcode-Problems/tree/master/0264-ugly-number-ii) |
+| [0279-perfect-squares](https://github.com/Aniket-Singh25cp/Leetcode-Problems/tree/master/0279-perfect-squares) |
 | [0458-poor-pigs](https://github.com/Aniket-Singh25cp/Leetcode-Problems/tree/master/0458-poor-pigs) |
 | [0509-fibonacci-number](https://github.com/Aniket-Singh25cp/Leetcode-Problems/tree/master/0509-fibonacci-number) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Aniket-Singh25cp/Leetcode-Problems/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
@@ -549,6 +551,7 @@ Solutions to All the Leetcode Problems
 ## Breadth-First Search
 |  |
 | ------- |
+| [0279-perfect-squares](https://github.com/Aniket-Singh25cp/Leetcode-Problems/tree/master/0279-perfect-squares) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/Aniket-Singh25cp/Leetcode-Problems/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 ## Union-Find
 |  |
@@ -574,4 +577,12 @@ Solutions to All the Leetcode Problems
 |  |
 | ------- |
 | [0206-reverse-linked-list](https://github.com/Aniket-Singh25cp/Leetcode-Problems/tree/master/0206-reverse-linked-list) |
+## Knapsack Problem
+|  |
+| ------- |
+| [0279-perfect-squares](https://github.com/Aniket-Singh25cp/Leetcode-Problems/tree/master/0279-perfect-squares) |
+## Complete Knapsack
+|  |
+| ------- |
+| [0279-perfect-squares](https://github.com/Aniket-Singh25cp/Leetcode-Problems/tree/master/0279-perfect-squares) |
 <!---LeetCode Topics End-->
