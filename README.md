@@ -58,6 +58,7 @@ Solutions to All the Leetcode Problems
 | [1979-find-greatest-common-divisor-of-array](https://github.com/Aniket-Singh25cp/Leetcode-Problems/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2078-two-furthest-houses-with-different-colors](https://github.com/Aniket-Singh25cp/Leetcode-Problems/tree/master/2078-two-furthest-houses-with-different-colors) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Aniket-Singh25cp/Leetcode-Problems/tree/master/2089-find-target-indices-after-sorting-array) |
+| [2104-sum-of-subarray-ranges](https://github.com/Aniket-Singh25cp/Leetcode-Problems/tree/master/2104-sum-of-subarray-ranges) |
 | [2108-find-first-palindromic-string-in-the-array](https://github.com/Aniket-Singh25cp/Leetcode-Problems/tree/master/2108-find-first-palindromic-string-in-the-array) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/Aniket-Singh25cp/Leetcode-Problems/tree/master/2114-maximum-number-of-words-found-in-sentences) |
 | [2239-find-closest-number-to-zero](https://github.com/Aniket-Singh25cp/Leetcode-Problems/tree/master/2239-find-closest-number-to-zero) |
@@ -497,6 +498,7 @@ Solutions to All the Leetcode Problems
 | [0682-baseball-game](https://github.com/Aniket-Singh25cp/Leetcode-Problems/tree/master/0682-baseball-game) |
 | [1021-remove-outermost-parentheses](https://github.com/Aniket-Singh25cp/Leetcode-Problems/tree/master/1021-remove-outermost-parentheses) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/Aniket-Singh25cp/Leetcode-Problems/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
+| [2104-sum-of-subarray-ranges](https://github.com/Aniket-Singh25cp/Leetcode-Problems/tree/master/2104-sum-of-subarray-ranges) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -588,4 +590,8 @@ Solutions to All the Leetcode Problems
 |  |
 | ------- |
 | [0279-perfect-squares](https://github.com/Aniket-Singh25cp/Leetcode-Problems/tree/master/0279-perfect-squares) |
+## Monotonic Stack
+|  |
+| ------- |
+| [2104-sum-of-subarray-ranges](https://github.com/Aniket-Singh25cp/Leetcode-Problems/tree/master/2104-sum-of-subarray-ranges) |
 <!---LeetCode Topics End-->
