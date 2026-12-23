@@ -215,6 +215,7 @@ Solutions to All the Leetcode Problems
 | [0383-ransom-note](https://github.com/Aniket-Singh25cp/Leetcode-Problems/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/Aniket-Singh25cp/Leetcode-Problems/tree/master/0387-first-unique-character-in-a-string) |
 | [0389-find-the-difference](https://github.com/Aniket-Singh25cp/Leetcode-Problems/tree/master/0389-find-the-difference) |
+| [0405-convert-a-number-to-hexadecimal](https://github.com/Aniket-Singh25cp/Leetcode-Problems/tree/master/0405-convert-a-number-to-hexadecimal) |
 | [0451-sort-characters-by-frequency](https://github.com/Aniket-Singh25cp/Leetcode-Problems/tree/master/0451-sort-characters-by-frequency) |
 | [0541-reverse-string-ii](https://github.com/Aniket-Singh25cp/Leetcode-Problems/tree/master/0541-reverse-string-ii) |
 | [0657-robot-return-to-origin](https://github.com/Aniket-Singh25cp/Leetcode-Problems/tree/master/0657-robot-return-to-origin) |
@@ -265,6 +266,7 @@ Solutions to All the Leetcode Problems
 | [0264-ugly-number-ii](https://github.com/Aniket-Singh25cp/Leetcode-Problems/tree/master/0264-ugly-number-ii) |
 | [0279-perfect-squares](https://github.com/Aniket-Singh25cp/Leetcode-Problems/tree/master/0279-perfect-squares) |
 | [0367-valid-perfect-square](https://github.com/Aniket-Singh25cp/Leetcode-Problems/tree/master/0367-valid-perfect-square) |
+| [0405-convert-a-number-to-hexadecimal](https://github.com/Aniket-Singh25cp/Leetcode-Problems/tree/master/0405-convert-a-number-to-hexadecimal) |
 | [0441-arranging-coins](https://github.com/Aniket-Singh25cp/Leetcode-Problems/tree/master/0441-arranging-coins) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Aniket-Singh25cp/Leetcode-Problems/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0458-poor-pigs](https://github.com/Aniket-Singh25cp/Leetcode-Problems/tree/master/0458-poor-pigs) |
@@ -385,6 +387,7 @@ Solutions to All the Leetcode Problems
 | [0190-reverse-bits](https://github.com/Aniket-Singh25cp/Leetcode-Problems/tree/master/0190-reverse-bits) |
 | [0231-power-of-two](https://github.com/Aniket-Singh25cp/Leetcode-Problems/tree/master/0231-power-of-two) |
 | [0389-find-the-difference](https://github.com/Aniket-Singh25cp/Leetcode-Problems/tree/master/0389-find-the-difference) |
+| [0405-convert-a-number-to-hexadecimal](https://github.com/Aniket-Singh25cp/Leetcode-Problems/tree/master/0405-convert-a-number-to-hexadecimal) |
 | [0645-set-mismatch](https://github.com/Aniket-Singh25cp/Leetcode-Problems/tree/master/0645-set-mismatch) |
 | [0762-prime-number-of-set-bits-in-binary-representation](https://github.com/Aniket-Singh25cp/Leetcode-Problems/tree/master/0762-prime-number-of-set-bits-in-binary-representation) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/Aniket-Singh25cp/Leetcode-Problems/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
