@@ -265,6 +265,7 @@ Solutions to All the Leetcode Problems
 | [0263-ugly-number](https://github.com/Aniket-Singh25cp/Leetcode-Problems/tree/master/0263-ugly-number) |
 | [0264-ugly-number-ii](https://github.com/Aniket-Singh25cp/Leetcode-Problems/tree/master/0264-ugly-number-ii) |
 | [0279-perfect-squares](https://github.com/Aniket-Singh25cp/Leetcode-Problems/tree/master/0279-perfect-squares) |
+| [0319-bulb-switcher](https://github.com/Aniket-Singh25cp/Leetcode-Problems/tree/master/0319-bulb-switcher) |
 | [0367-valid-perfect-square](https://github.com/Aniket-Singh25cp/Leetcode-Problems/tree/master/0367-valid-perfect-square) |
 | [0405-convert-a-number-to-hexadecimal](https://github.com/Aniket-Singh25cp/Leetcode-Problems/tree/master/0405-convert-a-number-to-hexadecimal) |
 | [0441-arranging-coins](https://github.com/Aniket-Singh25cp/Leetcode-Problems/tree/master/0441-arranging-coins) |
@@ -602,4 +603,8 @@ Solutions to All the Leetcode Problems
 |  |
 | ------- |
 | [2104-sum-of-subarray-ranges](https://github.com/Aniket-Singh25cp/Leetcode-Problems/tree/master/2104-sum-of-subarray-ranges) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/Aniket-Singh25cp/Leetcode-Problems/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
