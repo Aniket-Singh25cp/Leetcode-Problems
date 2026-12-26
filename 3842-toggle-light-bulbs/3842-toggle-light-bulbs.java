@@ -1,11 +1,11 @@
 class Solution {
     public List<Integer> toggleLightBulbs(List<Integer> bulbs) {
-        BitSet b1 = new BitSet();
-        for(int x : bulbs){
-            b1.flip(x);
+        int cnt[] = new int[101];
+        for(int x : bulbs) cnt[x]++;
+        List<Integer> ans = new ArrayList<>();
+        for(int i = 1; i < 101; i++){
+            if((cnt[i] & 1) == 1) ans.add(i);
         }
-        return b1.stream()
-                     .boxed()
-                     .collect(Collectors.toList());
+        return ans;
     }
 }
