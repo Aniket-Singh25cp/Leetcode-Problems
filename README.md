@@ -243,6 +243,7 @@ Solutions to All the Leetcode Problems
 | [3794-reverse-string-prefix](https://github.com/Aniket-Singh25cp/Leetcode-Problems/tree/master/3794-reverse-string-prefix) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/Aniket-Singh25cp/Leetcode-Problems/tree/master/3863-minimum-operations-to-sort-a-string) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Aniket-Singh25cp/Leetcode-Problems/tree/master/3884-first-matching-character-from-both-ends) |
+| [3894-traffic-signal-color](https://github.com/Aniket-Singh25cp/Leetcode-Problems/tree/master/3894-traffic-signal-color) |
 | [3983-subsequence-after-one-replacement](https://github.com/Aniket-Singh25cp/Leetcode-Problems/tree/master/3983-subsequence-after-one-replacement) |
 ## Sliding Window
 |  |
@@ -308,6 +309,7 @@ Solutions to All the Leetcode Problems
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/Aniket-Singh25cp/Leetcode-Problems/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3870-count-commas-in-range](https://github.com/Aniket-Singh25cp/Leetcode-Problems/tree/master/3870-count-commas-in-range) |
 | [3871-count-commas-in-range-ii](https://github.com/Aniket-Singh25cp/Leetcode-Problems/tree/master/3871-count-commas-in-range-ii) |
+| [3894-traffic-signal-color](https://github.com/Aniket-Singh25cp/Leetcode-Problems/tree/master/3894-traffic-signal-color) |
 ## Enumeration
 |  |
 | ------- |
@@ -363,6 +365,7 @@ Solutions to All the Leetcode Problems
 | [3360-stone-removal-game](https://github.com/Aniket-Singh25cp/Leetcode-Problems/tree/master/3360-stone-removal-game) |
 | [3498-reverse-degree-of-a-string](https://github.com/Aniket-Singh25cp/Leetcode-Problems/tree/master/3498-reverse-degree-of-a-string) |
 | [3842-toggle-light-bulbs](https://github.com/Aniket-Singh25cp/Leetcode-Problems/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/Aniket-Singh25cp/Leetcode-Problems/tree/master/3894-traffic-signal-color) |
 ## Interactive
 |  |
 | ------- |
